@@ -4,27 +4,37 @@
 
 # nanoodle
 
-**Visual AI playground — build and share AI apps with drag-and-drop noodle graphs.**
+Connect steps on a canvas to make a picture, edit a clip or turn a workflow into a reusable form. Start with a saved example, change one input and compare the results.
 
-Wire up text, image, audio, and video models on a canvas, press ▶, and turn the result into an app you can share with a link or export as a single HTML file. Everything runs in your browser.
+## Make something without an account
 
-- 🔒 **No servers, no analytics** — your key, your data, your browser. Nothing is tracked, nothing is stored on our side.
-- 🔑 **Bring your own key** — powered by [NanoGPT](https://nano-gpt.com), pay per use across hundreds of models.
-- 📦 **Runs anywhere** — share apps as a link (no account needed) or export standalone HTML.
+1. **[Try the greeting app](https://nanoodle.com/guide/share-links#greeting).** Open the app and choose **Run**. You’ll get `Hello, world!`. Replace **Second text** with `everyone!` and run again. Open **3 steps** to see how the app joined the words.
+2. **[Join two shots](https://nanoodle.com/#library=join-two-shots).** Choose **Use sample**, then **Run**. Watch **Both shots**. The wide view of a toy train cuts to a close view of the track. [Compare the cut and try four more edits](https://nanoodle.com/guide/local-edits).
 
-**Try it: [nanoodle.com](https://nanoodle.com)** · MIT licensed
+Both examples run on your device. For a workflow that calls a model, check the estimate and what you’ll send before choosing **Run**. Model calls use your [NanoGPT](https://nano-gpt.com) account.
 
-| Use it when… | Repo | What it is |
-| --- | --- | --- |
-| You want to build or remix a workflow | [nanoodle](https://github.com/nanoodlecom/nanoodle) | The playground — editor, app runtime, the whole site |
-| You want ready-made graphs to start from | [awesome-noodles](https://github.com/nanoodlecom/awesome-noodles) | Curated gallery — open any entry straight onto your canvas |
-| You want to see what people ship with it | [built-with-nanoodle](https://github.com/nanoodlecom/built-with-nanoodle) | Apps people built — every entry opens and runs in your browser |
-| You want a workflow rendered in your page | [noodle-embed](https://github.com/nanoodlecom/noodle-embed) | Embed a graph read-only anywhere — one ES module, zero deps |
-| You want to run a saved graph from Node | [nanoodle-js](https://github.com/nanoodlecom/nanoodle-js) | Zero-dependency JS executor + `npx nanoodle` CLI |
-| …or from Python | [nanoodle-py](https://github.com/nanoodlecom/nanoodle-py) | Zero-dependency Python executor — same graphs, same results |
-| Your AI agent speaks MCP | [nanoodle-mcp](https://github.com/nanoodlecom/nanoodle-mcp) | Your saved workflows as MCP tools, callable from any MCP client |
-| Your graph should run in CI | [run-noodle-action](https://github.com/nanoodlecom/run-noodle-action) | GitHub Action — run a noodle graph in your workflow |
-| Your agent should *design* graphs itself | [nanoodle-skill](https://github.com/nanoodlecom/nanoodle-skill) | Agent Skill: teach your AI agent to build and run noodle graphs |
-| Your agent should run one prebuilt task | [noodle-skills](https://github.com/nanoodlecom/noodle-skills) | Ready-to-install skills, each wrapping one workflow |
-| You're shortening a share link | [nanolink](https://github.com/nanoodlecom/nanolink) | First-party link shortener — no analytics, no logs |
-| You just need to join mp4 clips | [mp4cat](https://github.com/nanoodlecom/mp4cat) | Lossless mp4 concatenation in browser or Node — no ffmpeg, no re-encode |
+## Find a starting point
+
+- [Worked examples](https://nanoodle.com/guide/examples/) show what to change first and where to look in the result.
+- [Field notes](https://nanoodle.com/guide/field-notes/) pair the [Subnano articles](https://subnano.ai/@nano_maxi) with current workflows. Compare the saved run with the steps you can try today.
+- [Run a workflow from code](https://nanoodle.com/guide/run-headless) to inspect the inputs, try a local run and save an intermediate result.
+
+## Pick a project
+
+| Task | Project |
+| --- | --- |
+| Build a workflow or turn it into an app | [nanoodle](https://github.com/nanoodlecom/nanoodle) |
+| Pick a recipe with a graph and commands | [awesome-noodles](https://github.com/nanoodlecom/awesome-noodles) |
+| Try an app and download its workflow | [built-with-nanoodle](https://github.com/nanoodlecom/built-with-nanoodle) |
+| Embed a read-only workflow on a page | [noodle-embed](https://github.com/nanoodlecom/noodle-embed) |
+| Run a saved graph in JavaScript, Python or Rust | [nanoodle-js](https://github.com/nanoodlecom/nanoodle-js) · [nanoodle-py](https://github.com/nanoodlecom/nanoodle-py) · [nanoodle-rs](https://github.com/nanoodlecom/nanoodle-rs) |
+| Expose workflows as tools in an MCP client | [nanoodle-mcp](https://github.com/nanoodlecom/nanoodle-mcp) |
+| Run a workflow in GitHub Actions | [run-noodle-action](https://github.com/nanoodlecom/run-noodle-action) |
+| Teach an agent to build workflows | [nanoodle-skill](https://github.com/nanoodlecom/nanoodle-skill) |
+| Give an agent a ready-made task | [noodle-skills](https://github.com/nanoodlecom/noodle-skills) |
+| Shorten a public workflow or app link | [nanolink](https://github.com/nanoodlecom/nanolink) |
+| Join compatible MP4 clips without re-encoding | [mp4cat](https://github.com/nanoodlecom/mp4cat) |
+
+## Before sharing
+
+Anyone with a [full share link](https://nanoodle.com/guide/share-links) can read its prompts, settings and included samples. A shortener stores the destination. Check the copy in a private window before you post it. An editor **Save** file can also include uploads.
